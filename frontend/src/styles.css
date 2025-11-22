@@ -1,0 +1,66 @@
+/* CSS Variables for StarFolk Design System */
+
+:root {
+  /* Inter Font Configuration */
+  font-family: Inter, sans-serif;
+  font-feature-settings:
+    'liga' 1,
+    'calt' 1; /* fix for Chrome */
+
+  /* Colors */
+  --color-background: #f9f7f7; /* vx-warm-neutral/50 */
+  --color-white: #ffffff;
+  --color-border: #e7e4e4;
+  --color-border-light: #d4d4d8;
+  --color-text-muted: #71717a;
+  --color-text-primary: #464343; /* Main text color */
+  --color-text-secondary: #3f3f46; /* sl-grey-neutral/700 */
+  --color-surface-hover: #f5f5f5; /* Hover background */
+  --color-accent: #eb6a00; /* Orange accent */
+  --color-accent-hover: #d55a00; /* Darker orange */
+  --color-error: #ff2d55; /* Error color */
+  --color-success: #00c853; /* Success color */
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+  --transition-slow: 0.5s ease;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 20px;
+  --space-2xl: 24px;
+  --space-3xl: 32px;
+  --space-4xl: 48px;
+
+  /* Typography */
+  --font-family-base: Inter, sans-serif;
+  --font-family-mono: 'SF Mono', Monaco, 'Cascadia Code', 'Roboto Mono', 'Courier New', monospace;
+
+  --font-size-xs: 12px;
+  --font-size-sm: 13px;
+  --font-size-base: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 24px;
+  --font-size-3xl: 32px;
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --line-height-tight: 1.25;
+  --line-height-base: 1.5;
+  --line-height-relaxed: 1.75;
+}
+
+@supports (font-variation-settings: normal) {
+  :root {
+    font-family: InterVariable, sans-serif;
+  }
+}
